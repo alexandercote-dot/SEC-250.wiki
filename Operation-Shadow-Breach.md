@@ -6,9 +6,7 @@ Step 5: Username: arodriguez
 
 Step 6: Decrypted text: Cqrwt-Lxuunlc-Yajlcrlju-Knbc-Proc --> Think-Collect-Practical-Best-Gift
 
-Step 7: 
-
-Restricted File Path: /internal/docs/risk_acceptance_form.txt
+Find Restricted File Path: /internal/docs/risk_acceptance_form.txt
 
 Attack: CVE-2021-41773
 
@@ -22,11 +20,11 @@ We first found the current version of Apache, then we found the IP address, then
 
 2. If you were TechNova's security team, at which stage do you think you could you have detected this attack? How?
 
-Stage 4 at nmap, because it is very loud.
+Stage 4 at nmap, because it is very loud and easy to be detected by those protecting the information0.
 
 3. Rate the severity of the Apache 2.4.49 vulnerability on a scale of 1-10. Justify your rating using CVSS scores and business and context.
 
-I would rate it a 10 because of it's simplicity and ease of access. The ability to access any directory just by changing the url address is extremely powerful.
+I would rate it a 10 because of it's simplicity and ease of access. The ability to access any directory just by changing the url address is extremely powerful, and is extremely simplistic.
 
 4. After reading the risk acceptance form, explain WHY TechNova chose to keep the vulnerable server running instead of patching it immediately? 
 
