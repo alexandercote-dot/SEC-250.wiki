@@ -49,4 +49,4 @@ What was the most challenging aspect of this combined mission?
 There was no real challenge in combining the missions.
 
 How would you improve your strategy if you could replay?
-My strategies worked fine, and I got them done as fast as I could.
+I would try to press the buttons faster.
