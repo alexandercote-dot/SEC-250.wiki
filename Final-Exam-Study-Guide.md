@@ -14,3 +14,5 @@ ifconfig kali, ipconfig window
 ping 
 mv = move cmd
 Block ssh for this session
+
+iptables firewall
